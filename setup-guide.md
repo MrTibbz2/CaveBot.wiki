@@ -69,7 +69,7 @@ pip install fastapi uvicorn jinja2 websockets
 
 #### Run Development Server
 ```bash
-python main.py
+python -m uvicorn main:app -reload
 # Access at: http://localhost:8000
 ```
 
