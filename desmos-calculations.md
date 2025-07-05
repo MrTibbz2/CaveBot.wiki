@@ -25,9 +25,16 @@ This guide lets you build a bot (or any shape) in Desmos that can:
 
 ## 🧾 General Rotation + Translation Formula
 
-For any relative point `(dx, dy)`, the **absolute position** `(x', y')` is:
+For any relative point `(dx, dy)`, the **absolute position** (x, y) is:
 
 ```
-x' = N + W * dx * cos(t) - L * dy * sin(t)
-y' = M + W * dx * sin(t) + L * dy * cos(t)
+x = N + W * dx * cos(t) - L * dy * sin(t)
+y = M + W * dx * sin(t) + L * dy * cos(t)
+```
+
+without using w and l to scale when changed: 
+```
+x   = N + dx * cos(t) - dy * sin(t)
+y = M + dx * sin(t) + dy * cos(t)
+```
 ```
