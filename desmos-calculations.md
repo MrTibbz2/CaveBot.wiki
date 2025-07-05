@@ -34,7 +34,7 @@ y = M + W * dx * sin(t) + L * dy * cos(t)
 
 without using w and l to scale when changed: 
 ```
-x   = N + dx * cos(t) - dy * sin(t)
+x = N + dx * cos(t) - dy * sin(t)
 y = M + dx * sin(t) + dy * cos(t)
 ```
 ```
